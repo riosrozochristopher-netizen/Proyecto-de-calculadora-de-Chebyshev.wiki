@@ -1,0 +1,1 @@
+Aquí vas a poder resolver problemas matemáticos con el teorema de Chebyshev especializado en estadísticas en donde podrás calcular los procedimientos y ver las fórmulas
